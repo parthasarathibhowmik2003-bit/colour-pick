@@ -1,5 +1,5 @@
 <h3> Direct link: https://colourpickpsb.oneapp.dev/#c-735dfc</h3>
-# 🎨 Colour Pick: Color Studio
+<H1>🎨 Colour Pick: Color Studio</H1>
 
 A color picker and palette studio in a single HTML file. It runs entirely in the browser, with no backend, build step or installation.
 
